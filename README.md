@@ -46,13 +46,26 @@ The project demonstrates the practical application of fundamental programming co
 ![Edit Order](https://github.com/salmasaberahmed/BIT_AND_BITE/blob/main/order%20managment%20.png)
 
 ### 4. Final Receipt
-![Final Receipt](screenshots/final-receipt.png)
+![Final Receipt](https://github.com/salmasaberahmed/BIT_AND_BITE/blob/main/final%20receipt.png)
 
-## 👩‍💻 My Contribution
+## 👩‍💻 My Technical Contributions
 
-Contributed to the development of BIT & BITE as part of a collaborative university project.
+As a team member of BIT & BITE, I contributed to the core development and structure of the restaurant ordering system, focusing on designing and implementing the menu system and organizing the program's functionality.
 
-[Add your specific responsibilities here.]
+My main responsibilities included:
+
+- **Menu System Design:** Designed and structured the interactive menu, organizing food items into categories such as Pasta, Pizza, Burgers, Appetizers, and Drinks to create a clear and organized ordering experience.
+
+- **Array Implementation:** Used C++ arrays to organize and manage menu data, including food items and their associated information.
+
+- **Function Development:** Implemented and structured C++ functions to divide the program into organized, reusable components, making the code easier to manage and maintain.
+
+- **Code Organization:** Contributed to structuring the program logic and organizing its components to support the overall restaurant ordering workflow.
+
+### Technical Skills Applied
+C++ | Arrays | Functions | Problem Solving | Program Structure | Logical Thinking
+
+**Project Collaboration:** Worked as part of a team to develop a complete console-based restaurant ordering application, combining individual contributions into one integrated project.
 
 ## 🎓 Project Information
 
