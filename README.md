@@ -1,44 +1,64 @@
-# 🍽️ BIT & BITE – Restaurant Ordering System
+# 🍽️ BIT & BITE
+### Restaurant Ordering System | C++
 
-A C++ console-based restaurant ordering system developed as a team academic project.
+A console-based restaurant ordering system developed as a team academic project, designed to simplify the ordering process through an interactive menu and structured order management.
 
 ## 📌 Project Overview
 
-BIT & BITE is an interactive restaurant ordering application designed to organize menu items and simplify the customer ordering process.
+BIT & BITE is a C++ application that allows customers to browse food categories, select menu items, manage their orders, and complete their purchases through an interactive console interface.
 
-The project applies fundamental C++ programming concepts to build a structured and user-friendly ordering experience.
+The project demonstrates the practical application of fundamental programming concepts through a structured ordering workflow.
 
-## ✨ Features
+## ✨ Key Features
 
-- Interactive restaurant menu.
-- Multiple food categories.
-- Menu item selection.
-- Order management.
-- Quantity selection and updates.
-- Editing and deleting order items.
+- **Interactive Menu:** Browse different food categories, including Pasta, Pizza, Burgers, Appetizers, and Drinks.
+- **Add Items:** Select food items and specify quantities.
+- **Edit Orders:** Change quantities, replace items, or remove items.
+- **Order Management:** Review and manage the current order.
+- **Flexible Ordering:** Choose between Dine-in and Delivery.
+- **Automated Calculations:** Calculate subtotals, 14% VAT, and delivery fees.
+- **Digital Receipt:** Generate a final receipt with itemized prices and the total amount due.
+- **Order Confirmation:** Confirm and complete the ordering process.
 
 ## 🛠️ Technologies & Concepts
 
-- C++
+**Language:** C++
+
+**Programming Concepts:**
 - Arrays
 - Functions
 - Loops
 - Conditional Statements
+- Data Organization
+- Menu-driven Programming
 
-## 👩‍💻 My Contributions
+## 📸 Project Screenshots
 
-As a team member, I was responsible for:
+### 1. Main Menu
+![Main Menu](screenshots/main-menu.png)
 
-- Designing and implementing the menu structure.
-- Organizing menu categories and items using arrays.
-- Developing program functions to support the application's functionality.
+### 2. Food Menu
+![Food Menu](screenshots/food-menu.png)
 
-## 🎓 Project Type
+### 3. Order Management
+![Edit Order](screenshots/edit-order.png)
 
-Team Academic Project
+### 4. Final Receipt
+![Final Receipt](screenshots/final-receipt.png)
 
-Developed as part of a university Computer Skills course.
+## 👩‍💻 My Contribution
+
+Contributed to the development of BIT & BITE as part of a collaborative university project.
+
+[Add your specific responsibilities here.]
+
+## 🎓 Project Information
+
+- **Project:** BIT & BITE
+- **Type:** Team Academic Project
+- **Course:** Computer Skills
+- **University:** Helwan National University
 
 ---
 
-**BIT & BITE | Turning food choices into a simple ordering experience.**
+*BIT & BITE — A simple and organized approach to restaurant ordering.*
