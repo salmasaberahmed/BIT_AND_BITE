@@ -35,10 +35,10 @@ The project demonstrates the practical application of fundamental programming co
 ## 📸 Project Screenshots
 
 ### 1. Main Menu
-![Main Menu](screenshots/main-menu.png)
+![Main Menu](https://github.com/salmasaberahmed/BIT_AND_BITE/blob/main/main%20menu.png)
 
 ### 2. Food Menu
-![Food Menu](screenshots/food-menu.png)
+![Food Menu]()
 
 ### 3. Order Management
 ![Edit Order](screenshots/edit-order.png)
