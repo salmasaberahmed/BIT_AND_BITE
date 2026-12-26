@@ -73,7 +73,8 @@ C++ | Arrays | Functions | Problem Solving | Program Structure | Logical Thinkin
 - **Type:** Team Academic Project
 - **Course:** Computer Skills
 - **University:** Helwan National University
-
+- **Department:** Engineering (Intelligent Systems Engineering)
+ 
 ---
 
 *BIT & BITE — A simple and organized approach to restaurant ordering.*
