@@ -43,7 +43,7 @@ The project demonstrates the practical application of fundamental programming co
 ![Food Menu](https://github.com/salmasaberahmed/BIT_AND_BITE/blob/main/food%20menu(burger).png)
 ![Food Menu](https://github.com/salmasaberahmed/BIT_AND_BITE/blob/main/appetizers%26%20drinks%20menu.png)
 ### 3. Order Management
-![Edit Order](screenshots/edit-order.png)
+![Edit Order](https://github.com/salmasaberahmed/BIT_AND_BITE/blob/main/order%20managment%20.png)
 
 ### 4. Final Receipt
 ![Final Receipt](screenshots/final-receipt.png)
